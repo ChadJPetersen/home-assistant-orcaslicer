@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.5.3-ls55
+
+- Upstream LinuxServer.io image changed from `v2.5.3-ls54` to `v2.5.3-ls55`.
+- Home Assistant will now advertise `v2.5.3-ls55` as an available app update.
+
 ## v2.5.3-ls54
 
 - Upstream LinuxServer.io image changed from `v2.5.2-ls53` to `v2.5.3-ls54`.
