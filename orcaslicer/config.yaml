@@ -1,5 +1,5 @@
 name: "OrcaSlicer"
-version: "v2.5.4-ls60"
+version: "v2.5.5-ls61"
 slug: "orcaslicer"
 description: >-
   Web-accessible OrcaSlicer using the official LinuxServer.io container,
